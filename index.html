@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit Converter</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&display=swap" rel="stylesheet">
+    <!-- Styles CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="main-container">
+
+        <div class="container-input">
+            <h1 class="main-title">Metric/Imperial Unit Conversion</h1>
+            <div class="centered-input">
+                <label for="input-number"></label>
+                <input type="number" class="input-number" id="input-number" name="input-text" min="1" max="999">
+            </div>
+            <button class="btn" id="btn">Convert</button>
+        </div>
+
+        <div class="container-results">
+            <div class="units">
+                <h2 class="title">Lenght (Meter/Feet)</h2>
+                <p class="text"><span data-role="input">0</span> meters = <span data-role="output">0</span> feet | <span data-role="input">0</span> feet = <span data-role="output">0</span> meters</p>
+            </div>
+            <div class="units">
+                <h2 class="title">Volume (Liters/Gallons)</h2>
+                <p class="text"><span data-role="input">0</span> liters = <span data-role="output">0</span> gallons | <span data-role="input">0</span> gallons = <span data-role="output">0</span> liters</p>
+            </div>
+            <div class="units">
+                <h2 class="title">Mass (Kilograms/Pounds)</h2>
+                <p class="text"><span data-role="input"">0</span> kilos = <span data-role="output">0</span> pounds | <span data-role="input">0</span> pounds = <span data-role="output">0</span> kilos</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,120 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body,
+input {
+    font-family: "Alan Sans", sans-serif;
+    color: #353535;
+}
+
+.main-container {
+    width: 550px;
+    height: 750;
+    margin: 40px auto;
+    border: 2px solid #353535;
+    border-radius: 4px;
+    background-color: #F4F4F4;
+}
+
+.container-input {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #6943FF;
+    color: #fff;
+    padding: 30px;
+}
+
+.main-title {
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+.input-number::-webkit-inner-spin-button,
+.input-number::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.input-number {
+    -moz-appearance: textfield;
+    appearance: none;
+    background-color: inherit;
+    width: 120px;
+    height: 80px;
+    border: 2px solid #B295FF;
+    border-radius: 6px;
+    font-size: 44px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #fff;
+    text-align: center;
+    margin-bottom: 26px;
+    outline: none;
+}
+
+.centered-input {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: inherit;
+}
+
+.btn {
+    background-color: #fff;
+    font-family: inherit;
+    color: #3D3D3D;
+    font-size: 18px;
+    font-weight: 600;
+    border: none;
+    border-radius: 4px;
+    padding: 8px 20px;
+    transition: box-shadow .2s, color .2s;
+}
+
+.btn:hover {
+    box-shadow: rgb(204, 219, 232) 3px 3px 2px 0px inset, rgba(204, 219, 232) -3px -3px 2px 0px inset;
+    cursor: pointer;
+    color: #160066;
+}
+
+.btn:focus {
+  box-shadow: 0 0 0 3px #ffffff; /* bianco */
+  outline: none;
+}
+
+
+.btn:active {
+  box-shadow: 0 0 12px 4px rgba(255, 255, 255, 0.5),
+              0 0 20px 6px rgba(106, 67, 255, 0.6);
+}
+
+.container-results {
+    background-color: #F4F4F4;
+    width: 500px;
+    margin: 30px auto;
+}
+
+.units {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #fff;
+    margin: 20px 0;
+    padding: 20px 0;
+}
+
+.title {
+    font-size: 18px;
+    color: #5A537B;
+    margin-bottom: 10px;
+}
+
+.text {
+    font-size: 16px;
+}
